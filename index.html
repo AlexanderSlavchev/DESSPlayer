@@ -351,7 +351,7 @@ input[type=range]::-moz-range-thumb{
         const mime = f.shortcutDetails ? f.shortcutDetails.targetMimeType : f.mimeType;
         const id = f.shortcutDetails ? f.shortcutDetails.targetId : f.id;
         if (mime === "application/vnd.google-apps.folder") {
-          if (depth < 3) out = out.concat(await listFolder(id, f.name, depth + 1));
+            continue;
         } else if ((mime || "").startsWith("audio/") || AUDIO_EXT.test(f.name)) {
           out.push({ id, name: f.name, folder: label });
         }
