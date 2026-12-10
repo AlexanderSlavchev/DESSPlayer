@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Десислава — сетлист за бенда · 15.12.2026</title>
+<style>
+:root {color-scheme:dark; font:100%/1.45 system-ui,sans-serif; background:#10121a; color:#f5f4fa}
+* {box-sizing:border-box}
+body {margin:0 auto; max-width:52rem; padding:1rem 1rem 3rem}
+h1,h2,h3,p {margin:0}
+header {padding:1rem 0 1.25rem}
+h1 {font-size:clamp(2rem,7vw,3.8rem); line-height:1.04}
+header p,.note,footer {color:#ced0de}
+header p {margin-top:.65rem}
+a {color:inherit}
+nav,.controls {display:flex; flex-wrap:wrap; gap:.45rem}
+nav {margin-top:1rem}
+nav a,button {border:1px solid #5b6277; border-radius:.55rem; padding:.55rem .7rem; background:#202430; color:inherit; font:inherit}
+nav a {display:inline-flex; align-items:center; min-height:44px; text-decoration:none}
+button {cursor:pointer; min-height:44px}
+button:disabled {opacity:.55; cursor:default}
+.js {display:none}
+.enhanced .js {display:block}
+.toolbar {position:sticky; top:0; z-index:1; background:#10121a; padding:.6rem 0; border-bottom:1px solid #454b5c}
+.search {display:flex; gap:.45rem; align-items:center; margin-bottom:.45rem}
+input {min-width:0; flex:1; height:44px; font:inherit; padding:.5rem; border-radius:.55rem; border:1px solid #5b6277; background:#202430; color:inherit}
+#status:empty {display:none}
+#status {margin-top:.3rem; font-size:.9rem}
+.set {margin-top:1.2rem; --section:#f6cb73}
+#section-19 {--section:#e4e6f4}
+#section-43 {--section:#aab8f7}
+#section-54 {--section:#ff9eaa}
+#section-64 {--section:#b9daca}
+h2 {font-size:1.25rem; padding:.4rem 0; color:var(--section); border-bottom:2px solid currentColor}
+.song,.cue {margin-top:.55rem; border-radius:.55rem; padding:.75rem; background:#202430}
+.song {display:grid; grid-template-columns:2.5rem minmax(0,1fr) auto; gap:.55rem; align-items:baseline}
+.number {font-size:1.5rem; font-weight:800; color:var(--section); font-variant-numeric:tabular-nums}
+h3 {font-size:clamp(1.15rem,4.7vw,1.65rem); line-height:1.2; overflow-wrap:anywhere}
+.time {font-size:.9rem; font-weight:650; font-variant-numeric:tabular-nums}
+.tag {display:inline-block; margin:.4rem .3rem 0 0; padding:.1rem .45rem; border-radius:.35rem; font-size:.87rem; font-weight:700}
+.guest {background:#433354;color:#f2d5ff}
+.medley {background:#25453e;color:#b9f1dc}
+.parts {margin:.3rem 0 0; padding-inline-start:1.3rem}
+.note,.flag {margin-top:.35rem; font-size:.9rem}
+.flag {color:#ffd69a}
+.cue {border-inline-start:4px solid; margin-inline-start:.5rem}
+.cue p {margin-top:.15rem}
+.speech {border-color:#85cbff; background:#192d3e}
+.speech strong {color:#a7daff}
+.transition {border-color:#83d9bb; background:#18352e}
+.transition strong {color:#b4f4dd}
+.song,.set {scroll-margin-top:9rem}
+.song:focus,.song[aria-current="true"],a:focus-visible,button:focus-visible,input:focus-visible {outline:2px solid #a7daff; outline-offset:2px}
+footer {margin-top:1.5rem; border-top:1px solid #5b6277; padding-top:.7rem; font-size:.9rem}
+footer p+p {margin-top:.4rem}
+[hidden] {display:none!important}
+@media print {
+  @page {margin:13mm}
+  :root {color-scheme:light; background:white; color:black; font-size:10pt}
+  body {padding:0; max-width:none}
+  header {padding:0 0 .4rem}
+  h1 {font-size:24pt}
+  header p,.note,footer,.flag {color:black}
+  nav,.enhanced .js {display:none}
+  .set {margin-top:.65rem}
+  .song,.cue {background:white; border:1px solid #999; padding:.32rem .48rem; margin-top:.28rem; break-inside:avoid}
+  .cue {border-inline-start:3px solid #444}
+  h2,h3,.number,.cue strong,.tag {color:black!important}
+  h2 {break-after:avoid}
+  h3 {font-size:12pt}
+  .number {font-size:13pt}
+  .tag {background:white; border:1px solid #aaa}
+  .song[aria-current="true"] {outline:none}
+  .set[hidden],.cue[hidden] {display:block!important}
+  .song[hidden] {display:grid!important}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Десислава · Сетлист</h1>
+<p>15.12.2026 · Arena 8888 Sofia</p>
+<nav aria-label="Секции"><a href="#section-3">Златна рокля</a><a href="#section-19">Бяла рокля</a><a href="#section-43">Черен тоалет</a><a href="#section-54">Червен тоалет</a><a href="#section-64">Финал / бис</a></nav>
+</header>
+<div class="toolbar js" aria-label="Управление на сетлиста">
+  <label class="search">Търси <input id="search" type="search" placeholder="Песен, гост, №" autocomplete="off"></label>
+  <div class="controls">
+    <button id="prev" type="button" disabled>‹ Предишна</button>
+    <button id="next" type="button">Към № 01 ›</button>
+    <button id="print" type="button">Печат</button>
+  </div>
+  <p id="status" role="status"></p>
+</div>
+<main>
+<section class="set" id="section-3"><h2>Златна рокля</h2>
+<aside class="cue transition"><strong>Интро</strong><p>Понтик лира</p></aside>
+<article class="song" id="song-1" tabindex="-1"><span class="number">01</span><div><h3>Интро + Бели нощи</h3></div><span class="time" aria-label="Времетраене 4:27">4:27</span></article>
+<article class="song" id="song-2" tabindex="-1"><span class="number">02</span><div><h3>Птица скитница</h3></div><span class="time" aria-label="Времетраене 4:26">4:26</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Поздравява публиката и отбелязва 30 години на сцена.</p></aside>
+<article class="song" id="song-3" tabindex="-1"><span class="number">03</span><div><h3>Просто забрави</h3><p class="note">Балет VEDA</p></div><span class="time" aria-label="Времетраене 3:16">3:16</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на публиката, че е на концерта, и въвежда зрителите в концерта.</p></aside>
+<article class="song" id="song-4" tabindex="-1"><span class="number">04</span><div><h3>Усещам</h3></div><span class="time" aria-label="Времетраене 2:51">2:51</span></article>
+<article class="song" id="song-5" tabindex="-1"><span class="number">05</span><div><h3>В друг живот</h3></div><span class="time" aria-label="Времетраене 3:20">3:20</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Ивана. Ивана влиза отдясно.</p></aside>
+<article class="song" id="song-6" tabindex="-1"><span class="number">06</span><div><h3>Жадни за любов</h3><span class="tag guest">Дует · Ивана</span></div><span class="time" aria-label="Времетраене 3:49">3:49</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на Ивана, докато тя излиза.</p></aside>
+<article class="song" id="song-7" tabindex="-1"><span class="number">07</span><div><h3>Думи две</h3><p class="note">Балет Ultraviolet кубове</p></div><span class="time" aria-label="Времетраене 3:47">3:47</span></article>
+<article class="song" id="song-8" tabindex="-1"><span class="number">08</span><div><h3>Мистерия</h3><p class="note">Балет Ultraviolet кубове</p></div><span class="time" aria-label="Времетраене 4:17">4:17</span></article>
+<article class="song" id="song-9" tabindex="-1"><span class="number">09</span><div><h3>Горещи страсти</h3><p class="note">аутро кубове</p></div><span class="time" aria-label="Времетраене 3:30">3:30</span></article>
+<article class="song" id="song-10" tabindex="-1"><span class="number">10</span><div><h3>Symphony Mashup 1</h3><span class="tag medley">Машъп</span><p class="note">Магия / криолини · Габриел</p></div><span class="time" aria-label="Времетраене 3:19">3:19</span></article>
+</section>
+<section class="set" id="section-19"><h2>Бяла рокля</h2>
+<article class="song" id="song-11" tabindex="-1"><span class="number">11</span><div><h3>Балади · Медли 1</h3><span class="tag medley">Медли</span><ol class="parts"><li>Следи от сълзи</li><li>Лъжа</li><li>И това ще преживея</li><li>Не вярвам</li></ol><p class="note">Балерина и Балетист - Вивиан и Габриел</p></div><span class="time" aria-label="Времетраене 7:55">7:55</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Тони Стораро.</p></aside>
+<article class="song" id="song-12" tabindex="-1"><span class="number">12</span><div><h3>Замълчи</h3><span class="tag guest">Дует · Тони Стораро</span></div><span class="time" aria-label="Времетраене 3:19">3:19</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на Тони Стораро, докато той излиза.</p></aside>
+<article class="song" id="song-13" tabindex="-1"><span class="number">13</span><div><h3>Мойто зайче</h3><p class="note">Балет Ultraviolet</p></div><span class="time" aria-label="Времетраене 3:54">3:54</span></article>
+<article class="song" id="song-14" tabindex="-1"><span class="number">14</span><div><h3>И на всички като тебе</h3><p class="note">Балет VEDA</p></div><span class="time" aria-label="Времетраене 3:43">3:43</span></article>
+<article class="song" id="song-15" tabindex="-1"><span class="number">15</span><div><h3>Мъжете всичко искат</h3><p class="note">Балет Ultraviolet</p></div><span class="time" aria-label="Времетраене 3:55">3:55</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Джена и Фики.</p></aside>
+<article class="song" id="song-16" tabindex="-1"><span class="number">16</span><div><h3>Джена и Фики</h3><span class="tag guest">Гости · Джена и Фики</span><span class="tag medley">Медли</span><ol class="parts"><li>Празнуваш</li><li>Да вдигнем шум</li></ol></div><span class="time" aria-label="Времетраене 6:36">6:36</span></article>
+<article class="song" id="song-17" tabindex="-1"><span class="number">17</span><div><h3>Върни радостта ми</h3><span class="tag guest">Изпълнява · Емилия</span><p class="flag">Времетраенето предстои да се уточни.</p></div></article>
+<article class="song" id="song-18" tabindex="-1"><span class="number">18</span><div><h3>Жадувам</h3></div><span class="time" aria-label="Времетраене 2:24">2:24</span></article>
+<article class="song" id="song-19" tabindex="-1"><span class="number">19</span><div><h3>Не си ми спешен</h3><p class="note">Балет VEDA · Деси участва в хореографията</p></div><span class="time" aria-label="Времетраене 2:38">2:38</span></article>
+<article class="song" id="song-20" tabindex="-1"><span class="number">20</span><div><h3>Не го прави</h3><p class="note">Балет Ultraviolet</p></div><span class="time" aria-label="Времетраене 3:25">3:25</span></article>
+<article class="song" id="song-21" tabindex="-1"><span class="number">21</span><div><h3>Два магнита</h3><p class="note">Балет VEDA</p></div><span class="time" aria-label="Времетраене 2:22">2:22</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Джордан.</p></aside>
+<article class="song" id="song-22" tabindex="-1"><span class="number">22</span><div><h3>Като преди</h3><span class="tag guest">Дует · Джордан</span></div><span class="time" aria-label="Времетраене 2:00">2:00</span></article>
+<article class="song" id="song-23" tabindex="-1"><span class="number">23</span><div><h3>Ангелите плачат</h3><span class="tag guest">Дует · Джордан</span></div><span class="time" aria-label="Времетраене 3:25">3:25</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на Джордан, докато той излиза.</p></aside>
+<article class="song" id="song-24" tabindex="-1"><span class="number">24</span><div><h3>Моето друго аз</h3><p class="note">Балет VEDA</p></div><span class="time" aria-label="Времетраене 3:06">3:06</span></article>
+<article class="song" id="song-25" tabindex="-1"><span class="number">25</span><div><h3>Бъди добро момче</h3><p class="note">Latino Dance</p></div><span class="time" aria-label="Времетраене 4:23">4:23</span></article>
+<aside class="cue transition"><strong>Инструментални сола · Смяна на тоалета</strong><p>„Бъди добро момче“ / Latino Dance. Една двойка танцьори. Бяла рокля → черен тоалет.</p></aside>
+</section>
+<section class="set" id="section-43"><h2>Черен тоалет</h2>
+<aside class="cue speech"><strong>Деси говори · За потвърждение</strong><p>Деси говори отпред преди „Забрави за мен“. Идеята е на Вили, чака одобрение и темата е отворена.</p></aside>
+<article class="song" id="song-26" tabindex="-1"><span class="number">26</span><div><h3>Балади · Медли 2</h3><span class="tag medley">Медли</span><ol class="parts"><li>Забрави за мен</li><li>Някой ден</li><li>Поискай от мен</li><li>Болка в минути</li></ol><p class="note">Балет Ultraviolet при „Забрави за мен“</p></div><span class="time" aria-label="Времетраене 5:43">5:43</span></article>
+<article class="song" id="song-27" tabindex="-1"><span class="number">27</span><div><h3>Смени паролата си</h3><p class="note">Балет VEDA</p></div><span class="time" aria-label="Времетраене 2:53">2:53</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Галин.</p></aside>
+<article class="song" id="song-28" tabindex="-1"><span class="number">28</span><div><h3>Нека да е тайно</h3><span class="tag guest">Дует · Галин</span></div><span class="time" aria-label="Времетраене 3:21">3:21</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на Галин, докато той излиза.</p></aside>
+<article class="song" id="song-29" tabindex="-1"><span class="number">29</span><div><h3>Пусни го пак</h3></div><span class="time" aria-label="Времетраене 2:52">2:52</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Галена.</p></aside>
+<article class="song" id="song-30" tabindex="-1"><span class="number">30</span><div><h3>В твоите очи</h3><span class="tag guest">Дует · Галена</span></div><span class="time" aria-label="Времетраене 3:24">3:24</span></article>
+<aside class="cue transition"><strong>Соло на виолончело · Смяна на тоалета</strong><p>Черен → червен тоалет. Около 3:00. Заменя видео стена 4.</p></aside>
+</section>
+<section class="set" id="section-54"><h2>Червен тоалет</h2>
+<article class="song" id="song-31" tabindex="-1"><span class="number">31</span><div><h3>Световен хит</h3><span class="tag guest">Изпълнява · Челист</span><p class="flag">Конкретното заглавие предстои да се уточни.</p></div><span class="time" aria-label="Времетраене 2:30">2:30</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Разказва откъде е тръгнала преди фолклорната песен „Калиманку Денко“.</p></aside>
+<article class="song" id="song-32" tabindex="-1"><span class="number">32</span><div><h3>Калиманку Денко</h3><p class="note">Фолклорна песен</p></div><span class="time" aria-label="Времетраене 2:30">2:30</span></article>
+<article class="song" id="song-33" tabindex="-1"><span class="number">33</span><div><h3>Завинаги</h3><p class="note">Балет Ultraviolet</p></div><span class="time" aria-label="Времетраене 3:16">3:16</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Представя Руслан.</p></aside>
+<article class="song" id="song-34" tabindex="-1"><span class="number">34</span><div><h3>Мила моя, мили мой</h3><span class="tag guest">Дует · Руслан</span></div><span class="time" aria-label="Времетраене 3:53">3:53</span></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на Руслан, докато той излиза.</p></aside>
+<article class="song" id="song-35" tabindex="-1"><span class="number">35</span><div><h3>Казваш, че ме обичаш</h3><p class="flag">Времетраенето предстои да се уточни.</p></div></article>
+<aside class="cue speech"><strong>Деси говори</strong><p>Благодари на екипа и публиката.</p></aside>
+</section>
+<section class="set" id="section-64"><h2>Финал / бис</h2>
+<article class="song" id="song-36" tabindex="-1"><span class="number">36</span><div><h3>Две сърца</h3><p class="flag">Времетраенето предстои да се уточни.</p></div></article>
+<article class="song" id="song-37" tabindex="-1"><span class="number">37</span><div><h3>Бис 2</h3><p class="flag">Заглавието и времетраенето предстои да се уточнят.</p></div></article>
+</section>
+</main>
+<footer>
+<p><strong>Номерация.</strong> 01–37 по редактирания сетлист. В оригинала е отбелязано 1–35. Всяко медли има един номер. Отделното интро с понтик лира, говоренето и инструменталните преходи са без номер. „Световен хит“ е отделен номер след солото за преобличане.</p>
+<p><strong>Времетраене.</strong> В оригинала са посочени 1:57:10 за готовите аранжименти. Това е записаната стойност в работния лист.</p>
+</footer>
+<script>
+const songs = [...document.querySelectorAll('.song')];
+const search = document.querySelector('#search');
+const prev = document.querySelector('#prev');
+const next = document.querySelector('#next');
+const status = document.querySelector('#status');
+const label = song => song.querySelector('.number').textContent;
+const visible = () => songs.filter(song => !song.hidden);
+let current = null;
+
+function updateNavigation() {
+  const available = visible();
+  const index = available.indexOf(current);
+  prev.disabled = index < 1;
+  next.disabled = index + 1 >= available.length;
+  next.textContent = next.disabled ? 'Следваща ›' : 'Към № ' + label(available[index + 1]) + ' ›';
+}
+
+function selectSong(song) {
+  current?.removeAttribute('aria-current');
+  current = song;
+  song.setAttribute('aria-current', 'true');
+  song.focus({preventScroll:true});
+  song.scrollIntoView({block:'start'});
+  updateNavigation();
+}
+
+function filterSongs() {
+  const query = search.value.toLocaleLowerCase('bg').trim();
+  const selectedNumber = query.match(/^№?\s*(\d{1,2})$/);
+  for (const song of songs) {
+    song.hidden = selectedNumber
+      ? Number(label(song)) !== Number(selectedNumber[1])
+      : !song.textContent.toLocaleLowerCase('bg').includes(query);
+  }
+  for (const cue of document.querySelectorAll('.cue')) cue.hidden = Boolean(query);
+  for (const set of document.querySelectorAll('.set')) set.hidden = !set.querySelector('.song:not([hidden])');
+  status.textContent = query ? (visible().length ? 'Намерени номера: ' + visible().length : 'Няма съвпадения.') : '';
+  updateNavigation();
+}
+
+prev.addEventListener('click', () => selectSong(visible()[visible().indexOf(current) - 1]));
+next.addEventListener('click', () => selectSong(visible()[visible().indexOf(current) + 1]));
+search.addEventListener('input', filterSongs);
+document.querySelector('nav').addEventListener('click', () => {
+  if (!search.value) return;
+  search.value = '';
+  filterSongs();
+});
+document.querySelector('main').addEventListener('click', event => {
+  const song = event.target.closest('.song');
+  if (song) selectSong(song);
+});
+document.querySelector('#print').addEventListener('click', () => window.print());
+document.documentElement.classList.add('enhanced');
+</script>
+</body>
+</html>
